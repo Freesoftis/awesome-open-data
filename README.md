@@ -34,6 +34,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [UNdata](http://data.un.org/) – United Nations’ statistical databases.
 - [Kaggle Datasets](https://www.kaggle.com/datasets) – Collection of curated datasets across domains.
 - [Google Dataset Search](https://datasetsearch.research.google.com/) – A search engine for datasets.
+- [WorldStats Live](https://worldstatslive.com/) – Live world statistics for 217 countries, 133 indicator rankings, and 75 cities, with live counters built from official sources such as the World Bank, UN, NASA, and USGS; free with no sign-up.
 
 ## Government Open Data
 
